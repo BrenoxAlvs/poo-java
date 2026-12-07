@@ -17,4 +17,8 @@ public class Personagem {
             vida = 100;
         }
     }
+
+    Personagem(String nomePersonagem) {
+        this.nome = nomePersonagem;
+    }
 }
